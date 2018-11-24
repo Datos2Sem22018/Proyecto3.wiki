@@ -1,6 +1,6 @@
 **Proyecto III-Tec Media File System **
 
-* [Descripción]()
+* [Descripción](https://github.com/Datos2Sem22018/Proyecto3/wiki/Descripci%C3%B3n)
 
 **Planificación y Administración del Proyecto**
 
