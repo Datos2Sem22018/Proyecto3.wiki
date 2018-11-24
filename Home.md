@@ -1,6 +1,6 @@
 ![tec](http://plazareal.co.cr/wp-content/uploads/2018/05/Logo-TEC-Pagina-Interna.png)
 
-# League of Gems
+# Tec Media File System 
 * Algoritmos y Estructuras de Datos II
 	* Profesor:
 		* Pedro Gutiérrez García
