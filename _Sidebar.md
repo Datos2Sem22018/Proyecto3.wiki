@@ -1,4 +1,4 @@
-**Proyecto III-Tec Media File System **
+** Proyecto III-Tec Media File System **
 
 * [Descripción](https://github.com/Datos2Sem22018/Proyecto3/wiki/Descripci%C3%B3n)
 
