@@ -13,7 +13,7 @@
 * Disk Nodes 
 
 	* Yo como usuario de TECMFS quiero poder almacenar los datos del cliente, sus bits de paridad, en los nodos disco.
-		* Covertir los datos en archivos binarios.
+		* Convertir los datos en archivos binarios.
 		* Distribuir los binarios en el sistema de Raid 5.
 		* Calcular el bit de paridad para el grupode archivos. 
 
