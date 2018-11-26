@@ -17,7 +17,7 @@
 
 
 **Descripción de los Algoritmos utilizados**
-* [Métodos]()
+* [Métodos](https://github.com/Datos2Sem22018/Proyecto3/wiki/M%C3%A9todos)
 
 **Problemas Encontrados** 
 * [Bugs]()
