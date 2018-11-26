@@ -40,7 +40,7 @@
 		* Recuperar la información del sistema Raid 5 en forma de archivos binarios.
 		* Almacenar momentáneamente la información para luego ser remitida al reproductor de video
 
-	*Yo como usuario de TECMFS quiero poder identificar claramente dónde exactamente se guardan los videos para realizar búsquedas de los videos que se quieran reproducir. 
+	* Yo como usuario de TECMFS quiero poder identificar claramente dónde exactamente se guardan los videos para realizar búsquedas de los videos que se quieran reproducir. 
 		* Programar un método de búsqueda.
 		* Buscar en la información del Raid 5 lo solicitado.
 		* Devolver el Path de la ubicación del Video.
