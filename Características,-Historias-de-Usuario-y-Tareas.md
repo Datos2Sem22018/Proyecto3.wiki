@@ -70,7 +70,7 @@
 
 	* Yo como usuario de TECMFS quiero poder interactuar con un interfaz sencilla para poder monitorear el estado actual de cada bloque de cada nodo del RAID y asegurarme de que todo esté funcionando en su completitud. 
 
-* Aplicación de Prueba 
+* Aplicación de Prueba KDM
 
 	* Yo como usuario de TECMFS quiero tener una aplicación llamada KDM VideoPlayer para comprobar la funcionalidad de TECMFS 
 
