@@ -13,7 +13,7 @@
 * [Diagrama](https://github.com/Datos2Sem22018/Proyecto3/wiki/Diagrama)
 
 **Descripción de las Estructuras desarrolladas**
-* [Lista Simple]()
+* [Lista Simple](https://github.com/Datos2Sem22018/Proyecto3/wiki/Lista-Simple)
 
 
 **Descripción de los Algoritmos utilizados**
