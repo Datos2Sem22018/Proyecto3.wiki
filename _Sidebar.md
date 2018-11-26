@@ -10,7 +10,7 @@
 * [Asignación de Tareas por Miembro de Equipo]()
 
 **Diagrama de Clases**
-* [Diagrama]()
+* [Diagrama](https://github.com/Datos2Sem22018/Proyecto3/wiki/Diagrama)
 
 **Descripción de las Estructuras desarrolladas**
 * [Lista Simple]()
