@@ -17,7 +17,7 @@
 		* Distribuir los binarios en el sistema de Raid 5.
 		* Calcular el bit de paridad para el grupo de archivos. 
 
-	* Yo como usuario de TECMFS enviar al nodo disco la configuración del IP/Port y el Path mediante un XML. 
+	* Yo como usuario de TECMFS quiero enviar al nodo disco, la configuración del IP/Port y el Path mediante un XML. 
 		* Configurar a los Disk Nodes con el cliente de TCP/IP 
 		* Establecer la comunicación mediante archivos XML
 		* Establecer el Puerto y la IP de cada Disk Node
